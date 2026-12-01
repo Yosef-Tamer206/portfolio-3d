@@ -331,10 +331,11 @@ img { display: block; }
   list-style: none;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  margin-top: 54px;
+  margin-top: 58px;
   border-top: 1px solid var(--line);
 }
-.facts-row li { padding: 22px 26px 6px 0; border-right: 1px solid var(--line); }
+.facts-row li { padding: 30px 34px 26px 0; border-right: 1px solid var(--line); }
+.facts-row li + li { padding-left: 34px; }
 .facts-row li:last-child { border-right: none; padding-right: 0; }
 .fact-k {
   display: block;
@@ -347,11 +348,11 @@ img { display: block; }
 }
 .fact-v { display: block; font-family: var(--serif); font-size: 21px; line-height: 1.25; }
 
-.stack-label { margin-top: 52px; }
+.stack-label { margin-top: 62px; }
 .stack-strip {
   position: relative;
-  margin: 14px -24px 0;
-  padding: 15px 0;
+  margin: 20px -24px 0;
+  padding: 22px 0;
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
   overflow: hidden;
@@ -390,7 +391,7 @@ img { display: block; }
 
 .about-quote {
   max-width: 720px;
-  margin: 56px auto 0;
+  margin: 72px auto 0;
   text-align: center;
   font-family: var(--serif);
   font-size: clamp(22px, 2.6vw, 32px);
@@ -597,12 +598,15 @@ img { display: block; }
   .about-band { padding: 60px 20px 48px; }
   .about-top { grid-template-columns: 1fr; gap: 22px; }
   .about-text { border-left: none; padding-left: 0; }
-  .facts-row { grid-template-columns: 1fr 1fr; margin-top: 40px; }
-  .facts-row li { padding: 18px 18px 14px 0; }
-  .facts-row li:nth-child(2n) { border-right: none; padding-right: 0; }
+  .facts-row { grid-template-columns: 1fr 1fr; margin-top: 44px; }
+  .facts-row li { padding: 24px 20px 22px 0; }
+  .facts-row li + li { padding-left: 20px; }
+  .facts-row li:nth-child(2n) { border-right: none; padding-right: 0; padding-left: 20px; }
+  .facts-row li:nth-child(2n+1) { padding-left: 0; }
   .facts-row li:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
-  .stack-strip { margin-left: -20px; margin-right: -20px; }
-  .about-quote { margin-top: 42px; }
+  .stack-label { margin-top: 48px; }
+  .stack-strip { margin-left: -20px; margin-right: -20px; padding: 20px 0; }
+  .about-quote { margin-top: 52px; }
   .case, .event { grid-template-columns: 1fr; gap: 30px; }
   .case:nth-child(even) .case-shot, .event:nth-child(even) .event-photos { order: 0; }
   .bento { grid-template-columns: 1fr; }
