@@ -7,6 +7,7 @@ const PROJECTS = [
   { name: 'GameArena', blurb: 'A dark, neon games showcase with a bold hero, tournament calls to action and team sections.', tech: ['HTML', 'CSS'], shot: 'shotGamearena.jpeg', live: 'https://yosef-tamer206.github.io/Games-Website/', code: 'https://github.com/Yosef-Tamer206/Games-Website', acc: '#8b5cf6' },
   { name: "What's For Dinner", blurb: 'Daily meal inspiration: recipe cards with ingredients, instructions, nutrition and chef tips.', tech: ['HTML', 'CSS', 'JavaScript'], shot: 'shotDinner.jpeg', live: 'https://yosef-tamer206.github.io/What-s-For-Dinner/', code: 'https://github.com/Yosef-Tamer206/What-s-For-Dinner', acc: '#e0763a' },
   { name: 'Kanban Task Manager', blurb: 'A Trello-style board for managing tasks across To Do, In Progress and Completed, saved in the browser.', tech: ['HTML', 'CSS', 'JavaScript'], shot: 'shotKanban.jpeg', live: 'https://yosef-tamer206.github.io/Kanban-Task-Manager/', code: 'https://github.com/Yosef-Tamer206/Kanban-Task-Manager', tag: 'Prototype', acc: '#38bdf8' },
+  { name: 'Titan Gym', blurb: 'An Arabic gym website with a dark red-and-black design: programs, trainers, membership plans, a class schedule, a BMI calculator and a join form.', tech: ['HTML', 'CSS', 'JavaScript'], shot: 'shotTitan.jpeg', live: 'https://yosef-tamer206.github.io/titan-gym/', code: 'https://github.com/Yosef-Tamer206/titan-gym', tag: 'Demo', acc: '#ef4a2d' },
 ];
 
 const casesEl = document.getElementById('cases');
