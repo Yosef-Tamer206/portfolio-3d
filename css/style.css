@@ -176,8 +176,8 @@ img { display: block; }
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
-  -webkit-mask-image: linear-gradient(to bottom, #000 0 68%, rgba(0,0,0,.92) 77%, rgba(0,0,0,.64) 86%, rgba(0,0,0,.28) 94%, transparent 100%);
-  mask-image: linear-gradient(to bottom, #000 0 68%, rgba(0,0,0,.92) 77%, rgba(0,0,0,.64) 86%, rgba(0,0,0,.28) 94%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0 82%, rgba(0,0,0,.85) 88%, rgba(0,0,0,.5) 94%, rgba(0,0,0,.18) 98%, transparent 100%);
+  mask-image: linear-gradient(to bottom, #000 0 82%, rgba(0,0,0,.85) 88%, rgba(0,0,0,.5) 94%, rgba(0,0,0,.18) 98%, transparent 100%);
   cursor: crosshair;
   touch-action: pan-y;
   -webkit-user-select: none;
