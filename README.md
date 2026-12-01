@@ -29,7 +29,7 @@ ship as JS bundles instead of real files.
 - Hero: headline, quick links, portrait that wipes to a masked version on hover (tap on touch)
 - About: intro, facts row, stack marquee, closing line
 - Skills: numbered list of the tools used day to day
-- Selected work: Mudabbir, Mal3abak (prototype), EliteHomes, NutriPlan, GameArena, What's For Dinner, Kanban Task Manager (prototype)
+- Selected work: Mudabbir, EliteHomes, NutriPlan, GameArena, What's For Dinner, Kanban Task Manager (prototype), Manara Education
 - Events: Instant Software Solutions tech day (Dec 2025), EELU Coexistence Week at the Police Academy (May 2026), Egypt Forum 2026 (Oct 2026)
 - Contact: mailto and copy-email buttons, GitHub and LinkedIn
 
