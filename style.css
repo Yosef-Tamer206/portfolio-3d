@@ -176,23 +176,10 @@ img { display: block; }
   position: relative;
   width: 100%;
   aspect-ratio: 1 / 1;
-  border-radius: 26px;
-  overflow: hidden;
-  border: 1px solid var(--line);
-  background: var(--panel);
   cursor: crosshair;
   touch-action: pan-y;
-  box-shadow: 0 50px 110px -60px rgba(0, 0, 0, 0.95), 0 0 0 1px rgba(255, 255, 255, 0.02) inset;
   -webkit-user-select: none;
   user-select: none;
-}
-.pw::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  border-radius: inherit;
-  pointer-events: none;
-  background: linear-gradient(180deg, rgba(8, 9, 11, 0) 55%, rgba(8, 9, 11, 0.55) 100%);
 }
 .pw-img {
   position: absolute;
