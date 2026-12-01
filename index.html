@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=1">
 </head>
 <body>
 
@@ -164,83 +164,24 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite">Email copied</div>
 
-<script src="images1.js"></script>
-<script src="images2.js"></script>
-<script src="images3.js"></script>
-<script src="images4.js"></script>
-<script src="images5.js"></script>
-<script src="images6.js"></script>
-<script src="images7.js"></script>
-<script src="images8.js"></script>
-<script src="images9.js"></script>
-<script src="images10.js"></script>
-<script src="images11.js"></script>
-<script src="images12.js"></script>
-<script src="images13.js"></script>
-<script src="images14.js"></script>
-<script src="images15.js"></script>
-<script src="images16.js"></script>
-<script src="app.js"></script>
-<script>
-(function(){
-  var el = document.getElementById('portraitWipe');
-  if(!el) return;
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var target = 0, cur = 0, raf = null, played = false, hintDone = false;
-
-  function set(v){ el.style.setProperty('--p', v.toFixed(4)); }
-  function tick(){
-    cur += (target - cur) * 0.16;
-    if (Math.abs(target - cur) < 0.0015) { cur = target; set(cur); raf = null; return; }
-    set(cur); raf = requestAnimationFrame(tick);
-  }
-  function go(t){
-    target = Math.max(0, Math.min(1, t));
-    if (!raf) raf = requestAnimationFrame(tick);
-  }
-  function hideHint(){
-    if (hintDone) return;
-    hintDone = true;
-    var hint = document.querySelector('.pw-hint');
-    if (hint) hint.classList.add('is-hidden');
-  }
-  function fromPointer(e){
-    var r = el.getBoundingClientRect();
-    var x = (e.clientX - r.left) / r.width;
-    var y = (e.clientY - r.top) / r.height;
-    go(x * 0.72 + y * 0.28);
-  }
-
-  el.addEventListener('pointermove', function(e){
-    if (e.pointerType === 'touch') return;
-    hideHint(); fromPointer(e);
-  });
-  el.addEventListener('pointerleave', function(){ go(0); });
-  el.addEventListener('pointerdown', function(e){
-    if (e.pointerType !== 'touch') return;
-    hideHint(); go(target > 0.5 ? 0 : 1);
-  });
-
-  if (!reduced) {
-    setTimeout(function(){
-      if (played || cur > 0.02) return;
-      played = true;
-      go(1);
-      setTimeout(function(){ if (target === 1) go(0); }, 1000);
-    }, 1100);
-  }
-})();
-</script>
-<script>
-(function(){
-  function fix(img){var s=img.getAttribute('src');if(s&&window.PIMG&&window.PIMG[s])img.src=window.PIMG[s];}
-  function scan(root){if(root.querySelectorAll)Array.prototype.forEach.call(root.querySelectorAll('img'),fix);}
-  new MutationObserver(function(muts){muts.forEach(function(m){
-    Array.prototype.forEach.call(m.addedNodes,function(n){if(n.nodeType!==1)return;if(n.tagName==='IMG')fix(n);scan(n);});
-    if(m.type==='attributes')fix(m.target);
-  });}).observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:['src']});
-  document.addEventListener('DOMContentLoaded',function(){scan(document);});
-})();
-</script>
+<script src="js/images1.js"></script>
+<script src="js/images2.js"></script>
+<script src="js/images3.js"></script>
+<script src="js/images4.js"></script>
+<script src="js/images5.js"></script>
+<script src="js/images6.js"></script>
+<script src="js/images7.js"></script>
+<script src="js/images8.js"></script>
+<script src="js/images9.js"></script>
+<script src="js/images10.js"></script>
+<script src="js/images11.js"></script>
+<script src="js/images12.js"></script>
+<script src="js/images13.js"></script>
+<script src="js/images14.js"></script>
+<script src="js/images15.js"></script>
+<script src="js/images16.js"></script>
+<script src="js/app.js"></script>
+<script src="js/hero-wipe.js"></script>
+<script src="js/img-resolver.js"></script>
 </body>
 </html>
