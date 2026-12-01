@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
@@ -27,24 +27,13 @@
   <!-- Hero -->
   <section class="hero">
     <div class="hero-glow" aria-hidden="true"></div>
-    <div class="hero-grid">
-      <div class="hero-copy">
-        <a class="pill-latest" href="#work"><span class="pill-tag">Latest</span> Mal3abak, a football pitch booking prototype <span class="pill-arrow">&rsaquo;</span></a>
-        <h1 class="hero-title">Interfaces that <em>feel</em> designed.<br>Code that <em>actually</em> ships.</h1>
-        <p class="hero-who">Hello, I'm <strong>Yousef Tamer</strong>, a <strong>Front-End Developer</strong></p>
-        <p class="hero-badge">BASED IN EGYPT &middot; FRONT-END DEVELOPER</p>
-        <div class="hero-actions">
-          <a class="btn-primary" href="#contact">Let's Connect <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
-          <button class="btn-ghost" id="copyEmailHero" type="button"><span class="copy-ic" aria-hidden="true"></span> yoseftamer206@gmail.com</button>
-        </div>
-      </div>
-      <div class="hero-portrait">
-        <div class="pw" id="portraitWipe">
-          <img class="pw-img pw-plain" src="portrait-plain.jpg" width="800" height="1066" alt="Yousef Tamer">
-          <img class="pw-img pw-masked" src="portrait-masked.jpg" width="800" height="1066" alt="" aria-hidden="true">
-        </div>
-        <p class="pw-hint"><span class="pw-hint-desktop">Hover the photo</span><span class="pw-hint-mobile">Tap the photo</span></p>
-      </div>
+    <a class="pill-latest" href="#work"><span class="pill-tag">Latest</span> Mal3abak, a football pitch booking prototype <span class="pill-arrow">&rsaquo;</span></a>
+    <h1 class="hero-title">Interfaces that <em>feel</em> designed.<br>Code that <em>actually</em> ships.</h1>
+    <p class="hero-who">Hello, I'm <strong>Yousef Tamer</strong>, a <strong>Front-End Developer</strong></p>
+    <p class="hero-badge">BASED IN EGYPT &middot; FRONT-END DEVELOPER</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="#contact">Let's Connect <span class="btn-arrow" aria-hidden="true">&rarr;</span></a>
+      <button class="btn-ghost" id="copyEmailHero" type="button"><span class="copy-ic" aria-hidden="true"></span> yoseftamer206@gmail.com</button>
     </div>
   </section>
 
@@ -179,58 +168,7 @@
 <script src="images13.js"></script>
 <script src="images14.js"></script>
 <script src="images15.js"></script>
-<script src="images16.js"></script>
 <script src="app.js"></script>
-<script>
-(function(){
-  var el = document.getElementById('portraitWipe');
-  if(!el) return;
-  var reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var target = 0, cur = 0, raf = null, played = false, hintDone = false;
-
-  function set(v){ el.style.setProperty('--p', v.toFixed(4)); }
-  function tick(){
-    cur += (target - cur) * 0.16;
-    if (Math.abs(target - cur) < 0.0015) { cur = target; set(cur); raf = null; return; }
-    set(cur); raf = requestAnimationFrame(tick);
-  }
-  function go(t){
-    target = Math.max(0, Math.min(1, t));
-    if (!raf) raf = requestAnimationFrame(tick);
-  }
-  function hideHint(){
-    if (hintDone) return;
-    hintDone = true;
-    var hint = document.querySelector('.pw-hint');
-    if (hint) hint.classList.add('is-hidden');
-  }
-  function fromPointer(e){
-    var r = el.getBoundingClientRect();
-    var x = (e.clientX - r.left) / r.width;
-    var y = (e.clientY - r.top) / r.height;
-    go(x * 0.72 + y * 0.28);
-  }
-
-  el.addEventListener('pointermove', function(e){
-    if (e.pointerType === 'touch') return;
-    hideHint(); fromPointer(e);
-  });
-  el.addEventListener('pointerleave', function(){ go(0); });
-  el.addEventListener('pointerdown', function(e){
-    if (e.pointerType !== 'touch') return;
-    hideHint(); go(target > 0.5 ? 0 : 1);
-  });
-
-  if (!reduced) {
-    setTimeout(function(){
-      if (played || cur > 0.02) return;
-      played = true;
-      go(1);
-      setTimeout(function(){ if (target === 1) go(0); }, 1000);
-    }, 1100);
-  }
-})();
-</script>
 <script>
 (function(){
   function fix(img){var s=img.getAttribute('src');if(s&&window.PIMG&&window.PIMG[s])img.src=window.PIMG[s];}
