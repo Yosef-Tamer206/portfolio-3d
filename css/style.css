@@ -620,13 +620,18 @@ img { display: block; }
   .case-title { font-size: 30px; }
 }
 @media (max-width: 560px) {
-  .nav { gap: 2px; padding: 6px; }
-  .nav-link { padding: 8px 11px; font-size: 13px; }
-  .nav-cta { padding: 8px 13px; font-size: 13px; }
+  .nav { gap: 1px; padding: 5px; max-width: calc(100vw - 16px); }
+  .nav-link { padding: 8px 7px; font-size: 12.5px; white-space: nowrap; }
+  .nav-cta { padding: 8px 10px; font-size: 12.5px; white-space: nowrap; }
   .event-photos { grid-template-columns: 1fr 1fr; }
 }
 @media (prefers-reduced-motion: reduce) {
   .blob, .shape, .stack-track, .about-top, .facts-row, .stack-label, .stack-strip, .about-quote { animation: none !important; }
   html { scroll-behavior: auto; }
   * { transition: none !important; }
+}
+
+@media (max-width: 360px) {
+  .nav-link { padding: 8px 5px; font-size: 11.5px; }
+  .nav-cta { padding: 8px 8px; font-size: 11.5px; }
 }
