@@ -284,15 +284,19 @@ img { display: block; }
   gap: 18px;
 }
 .bento-card {
+  transition: border-color .3s ease;
   background: var(--panel);
   border: 1px solid var(--line);
   border-radius: 22px;
   padding: 34px;
   overflow: hidden;
 }
-.bento-photo { grid-column: span 3; text-align: center; }
-.bento-stack { grid-column: span 3; }
-.bento-about { grid-column: span 4; }
+.bento-photo { grid-column: span 3; text-align: center; display: flex; flex-direction: column; justify-content: space-between; }
+.bento-photo .bento-head { max-width: 24ch; margin-left: auto; margin-right: auto; }
+.bento-stack { grid-column: span 3; display: flex; flex-direction: column; }
+.bento-stack .chips { margin-block: auto; padding-top: 8px; }
+.bento-card:hover { border-color: #333941; }
+.bento-about { grid-column: span 4; display: flex; flex-direction: column; justify-content: center; }
 .bento-facts { grid-column: span 2; }
 .bento-head {
   font-family: var(--serif);
@@ -303,21 +307,39 @@ img { display: block; }
 .bento-text { color: var(--muted); font-size: 15px; margin-top: 14px; }
 .orbit {
   position: relative;
-  width: 220px;
-  height: 220px;
-  margin: 6px auto 26px;
+  width: 186px;
+  height: 186px;
+  margin: 0 auto 20px;
   display: flex;
   align-items: center;
   justify-content: center;
 }
-.orbit img {
-  width: 132px;
-  height: 132px;
-  border-radius: 50%;
-  object-fit: cover;
-  border: 3px solid var(--panel);
+.medal {
   position: relative;
   z-index: 2;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: radial-gradient(circle at 50% 26%, #313845 0%, #1b1f26 58%, #101217 100%);
+  box-shadow: 0 0 0 1px #2a2f37, 0 22px 44px -20px rgba(0,0,0,.9);
+}
+.medal::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 50% 120%, rgba(96,132,255,.18), transparent 60%);
+  pointer-events: none;
+}
+.medal img {
+  position: absolute;
+  left: 50%;
+  bottom: -4%;
+  width: 136%;
+  height: auto;
+  transform: translateX(-50%);
+  filter: drop-shadow(0 8px 16px rgba(0,0,0,.55));
 }
 .ring {
   position: absolute;
@@ -332,11 +354,13 @@ img { display: block; }
   background: var(--panel-2);
   border: 1px solid var(--line);
   color: #cfd3d9;
-  font-size: 13.5px;
+  font-size: 14px;
   font-weight: 500;
-  padding: 7px 15px;
+  padding: 9px 17px;
   border-radius: 999px;
+  transition: border-color .25s ease, color .25s ease;
 }
+.chips li:hover { border-color: #3b414b; color: #fff; }
 .facts { list-style: none; margin-top: 16px; }
 .facts li {
   padding: 11px 0;
