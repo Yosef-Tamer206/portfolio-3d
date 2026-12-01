@@ -8,7 +8,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=4">
+<link rel="stylesheet" href="css/style.css?v=5">
+<link rel="stylesheet" href="css/skills.css?v=1">
 </head>
 <body>
 
@@ -82,6 +83,62 @@
   </section>
 
   <!-- Work -->
+  <!-- Skills -->
+  <section class="skills" id="skills">
+    <div class="skills-glow" aria-hidden="true">
+      <span class="skills-orb"></span><span class="skills-ring"></span>
+      <span class="skills-word" aria-hidden="true">skills</span>
+    </div>
+    <div class="skills-inner">
+      <div class="skills-head">
+        <div class="skills-head-main">
+          <p class="label">Skills</p>
+          <h2 class="skills-title">The tools I <em>actually</em> build with.</h2>
+        </div>
+        <p class="skills-lede">Seven things I reach for every day, from semantic markup to typed, component-driven interfaces.</p>
+        <span class="skills-rule" aria-hidden="true"></span>
+      </div>
+
+      <ol class="skill-list">
+        <li class="skill-row" style="--i:0">
+          <span class="skill-idx">01</span>
+          <span class="skill-name">HTML</span>
+          <span class="skill-meta"><span class="skill-tag">Markup</span><span class="skill-note">Semantic structure, accessible by default</span></span>
+        </li>
+        <li class="skill-row" style="--i:1">
+          <span class="skill-idx">02</span>
+          <span class="skill-name">CSS</span>
+          <span class="skill-meta"><span class="skill-tag">Styling</span><span class="skill-note">Layout systems, responsive detail, motion</span></span>
+        </li>
+        <li class="skill-row" style="--i:2">
+          <span class="skill-idx">03</span>
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-meta"><span class="skill-tag">Language</span><span class="skill-note">Interaction, DOM logic, clean state</span></span>
+        </li>
+        <li class="skill-row" style="--i:3">
+          <span class="skill-idx">04</span>
+          <span class="skill-name">TypeScript</span>
+          <span class="skill-meta"><span class="skill-tag">Language</span><span class="skill-note">Typed front-end code that stays readable</span></span>
+        </li>
+        <li class="skill-row" style="--i:4">
+          <span class="skill-idx">05</span>
+          <span class="skill-name">Angular</span>
+          <span class="skill-meta"><span class="skill-tag">Framework</span><span class="skill-note">Component-driven application structure</span></span>
+        </li>
+        <li class="skill-row" style="--i:5">
+          <span class="skill-idx">06</span>
+          <span class="skill-name">Bootstrap</span>
+          <span class="skill-meta"><span class="skill-tag">UI</span><span class="skill-note">Fast, consistent responsive interfaces</span></span>
+        </li>
+        <li class="skill-row" style="--i:6">
+          <span class="skill-idx">07</span>
+          <span class="skill-name">Git</span>
+          <span class="skill-meta"><span class="skill-tag">Tools</span><span class="skill-note">Version control, branches, clean history</span></span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
   <section class="work" id="work">
     <div class="section-head">
       <p class="label">Selected work</p>
@@ -182,5 +239,6 @@
 <script src="js/app.js"></script>
 <script src="js/hero-wipe.js"></script>
 <script src="js/img-resolver.js"></script>
+<script src="js/skills.js?v=1"></script>
 </body>
 </html>
