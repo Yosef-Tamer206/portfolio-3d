@@ -8,6 +8,7 @@ const PROJECTS = [
   { name: "What's For Dinner", blurb: 'Daily meal inspiration: recipe cards with ingredients, instructions, nutrition and chef tips.', tech: ['HTML', 'CSS', 'JavaScript'], shot: 'shotDinner.jpeg', live: 'https://yosef-tamer206.github.io/What-s-For-Dinner/', code: 'https://github.com/Yosef-Tamer206/What-s-For-Dinner', acc: '#e0763a' },
   { name: 'Kanban Task Manager', blurb: 'A Trello-style board for managing tasks across To Do, In Progress and Completed, saved in the browser.', tech: ['HTML', 'CSS', 'JavaScript'], shot: 'shotKanban.jpeg', live: 'https://yosef-tamer206.github.io/Kanban-Task-Manager/', code: 'https://github.com/Yosef-Tamer206/Kanban-Task-Manager', tag: 'Prototype', acc: '#38bdf8' },
   { name: 'Titan Gym', blurb: 'An Arabic gym website with a dark red-and-black design: programs, trainers, membership plans, a class schedule, a BMI calculator and a join form.', tech: ['HTML', 'CSS', 'JavaScript'], shot: 'shotTitan.jpeg', live: 'https://yosef-tamer206.github.io/titan-gym/', code: 'https://github.com/Yosef-Tamer206/titan-gym', tag: 'Demo', acc: '#ef4a2d' },
+  { name: 'Manara Education', blurb: 'An Arabic physics learning platform for secondary school students: courses by year, lessons, exams with instant grading, homework, and student sign-up and login.', tech: ['Angular', 'TypeScript'], shot: 'shotManara.jpeg', live: 'https://yosef-tamer206.github.io/manara-education/', code: 'https://github.com/Yosef-Tamer206/manara-education', tag: 'Platform', acc: '#ff800a' },
 ];
 
 const casesEl = document.getElementById('cases');
