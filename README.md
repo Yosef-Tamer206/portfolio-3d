@@ -8,6 +8,7 @@ Dark, calm front-end developer portfolio. Live at https://yosef-tamer206.github.
 index.html          markup and section content
 css/style.css       base styles, hero, about band, work, events, contact
 css/skills.css      skills section styles
+css/contact.css     contact section styles
 js/app.js           project cards, email copy, footer clock
 js/hero-wipe.js     hero portrait hover/tap wipe (Spider-Man mask reveal)
 js/skills.js        gentle reveal for the skills list
