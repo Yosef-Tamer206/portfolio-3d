@@ -140,51 +140,18 @@
   transition: color .45s ease;
 }
 
-/* cta cell */
-.skill-cell--cta { padding: 0; background: #0b0c10; }
-.skill-cta {
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
-  height: 100%;
-  min-height: 168px;
-  padding: 24px 22px 22px;
-  text-decoration: none;
-  color: var(--text);
-}
-.skill-cta-k {
-  font-family: var(--sans);
-  font-size: 12px;
-  font-weight: 600;
-  letter-spacing: .16em;
-  text-transform: uppercase;
-  line-height: 1.6;
-  color: var(--muted);
-  transition: color .45s ease;
-}
-.skill-cta-arrow {
-  font-size: 22px;
-  line-height: 1;
-  color: var(--accent);
-  transition: transform .5s cubic-bezier(.22, .7, .2, 1);
-}
-
 @media (hover: hover) and (pointer: fine) {
   .skill-cell:hover { background: #101218; }
   .skill-cell:hover .skill-ico { transform: translateY(-3px) scale(1.06); }
   .skill-cell:hover .skill-note { color: #b3b9c2; }
-  .skill-cell--cta:hover { background: #12141b; }
-  .skill-cell--cta:hover .skill-cta-arrow { transform: translateX(6px); }
-  .skill-cell--cta:hover .skill-cta-k { color: var(--text); }
 }
-.skill-cta:focus-visible { outline: 1px solid var(--accent); outline-offset: -4px; }
 
 /* ---------- Responsive ---------- */
 @media (max-width: 900px) {
   .skills-word { display: none; }
   .skills-head { grid-template-columns: 1fr; padding-bottom: 30px; }
   .skills-lede { justify-self: start; max-width: 46ch; padding-bottom: 0; }
-  .skill-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .skill-cell { min-height: 150px; padding: 20px 18px 18px; }
 }
 @media (max-width: 640px) {
@@ -198,13 +165,11 @@
   .skill-ico { width: 26px; height: 26px; margin-bottom: 6px; }
   .skill-name { font-size: 15px; }
   .skill-note { font-size: 12px; line-height: 1.45; }
-  .skill-cta { min-height: 0; padding: 18px 16px 16px; }
-  .skill-cta-k { font-size: 11px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
   .skills-orb, .skills-ring { animation: none; }
   .skill-cell { opacity: 1; transform: none; transition: none; }
   .skills-rule { transform: scaleX(1); transition: none; }
-  .skill-cell, .skill-ico, .skill-name, .skill-note, .skill-cta-k, .skill-cta-arrow { transition: none; }
+  .skill-cell, .skill-ico, .skill-name, .skill-note { transition: none; }
 }
