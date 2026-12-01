@@ -38,14 +38,14 @@
 }
 .skills-word {
   position: absolute;
-  right: 6px;
-  top: 10px;
+  right: -56px;
+  top: -34px;
   font-family: var(--serif);
   font-size: clamp(120px, 17vw, 250px);
   line-height: .8;
   letter-spacing: -.02em;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(242, 243, 245, .05);
+  -webkit-text-stroke: 1px rgba(242, 243, 245, .055);
   user-select: none;
   white-space: nowrap;
 }
