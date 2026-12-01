@@ -12,12 +12,12 @@ js/app.js           project cards, email copy, footer clock
 js/hero-wipe.js     hero portrait hover/tap wipe (Spider-Man mask reveal)
 js/skills.js        gentle reveal for the skills list
 js/img-resolver.js  swaps image names for the embedded data-URI bundles
-js/images1-16.js    generated bundles of base64 images (one per group)
+js/images1-17.js    generated bundles of base64 images (one per group)
 ```
 
 ## How the images work
 
-Images are embedded as base64 data URIs inside `js/images1-16.js`, which fill a
+Images are embedded as base64 data URIs inside `js/images1-17.js`, which fill a
 `window.PIMG` map at load. `js/img-resolver.js` then rewrites every ` `
 that names a key in that map, so the markup can keep plain filenames like
 `hero-tower.jpg`. GitHub's web upload flow rejects binary files, so the images
